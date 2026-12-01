@@ -53,7 +53,7 @@ const DATA = {
           "role": "共同一作",
           "title": "Temperature-stable high-κ oxides for miniaturized capacitors",
           "journal": "Nature Electronics",
-          "detail": "2026, Online",
+          "detail": "2026, 9: 1208-1219",
           "doi": "10.1038/s41928-026-01721-1",
           "roleType": "co-first"
         },
@@ -103,12 +103,13 @@ const DATA = {
         },
         {
           "year": 2026,
-          "authors": "莫良羽, <me>秦锦成</me><sup>*</sup>, 张发强, 刘志甫<sup>*</sup>, 马名生, 李永祥",
+          "authors": "莫良羽, <me>秦锦成</me><sup>*</sup>, 张发强, 马名生, 李永祥, 刘志甫<sup>*</sup>",
           "me": "Jincheng Qin",
           "role": "通讯作者",
           "title": "晶体图神经网络模型及其应用研究进展",
           "journal": "硅酸盐学报",
-          "detail": "2026, In Press",
+          "detail": "2026, 54(11): 4149-4168",
+          "doi": "10.14062/j.issn.0454-5648.20260029",
           "roleType": "corresponding"
         },
         {
@@ -309,7 +310,7 @@ const DATA = {
           "role": "Co-first Author",
           "title": "Temperature-stable high-κ oxides for miniaturized capacitors",
           "journal": "Nature Electronics",
-          "detail": "2026, Online",
+          "detail": "2026, 9: 1208-1219",
           "doi": "10.1038/s41928-026-01721-1",
           "roleType": "co-first"
         },
@@ -359,12 +360,13 @@ const DATA = {
         },
         {
           "year": 2026,
-          "authors": "Liangyu Mo, <me>Jincheng Qin</me><sup>*</sup>, Faqiang Zhang, Zhifu Liu<sup>*</sup>, Mingsheng Ma, Yongxiang Li",
+          "authors": "Liangyu Mo, <me>Jincheng Qin</me><sup>*</sup>, Faqiang Zhang, Mingsheng Ma, Yongxiang Li, Zhifu Liu<sup>*</sup>",
           "me": "Jincheng Qin",
           "role": "Corresponding Author",
-          "title": "Crystal graph neural network models and their applications: a review",
+          "title": "Research Progress on Crystal Graph Neural Network Models and Their Applications",
           "journal": "Journal of the Chinese Ceramic Society",
-          "detail": "2026, In Press",
+          "detail": "2026, 54(11): 4149-4168",
+          "doi": "10.14062/j.issn.0454-5648.20260029",
           "roleType": "corresponding"
         },
         {
@@ -560,7 +562,7 @@ function renderHero() {
   $("hero-tagline").textContent = currentLang === "zh" ? "AI for Materials · 材料智能研究" : "AI for Materials";
   $("hero-projects-cta").textContent = currentLang === "zh" ? "代表性研究" : "Selected Research";
   $("hero-pubs-cta").textContent = currentLang === "zh" ? "论文发表" : "Publications";
-  $("hero-update").textContent = currentLang === "zh" ? "最近更新：2026-10-11" : "Last updated: 2026-10-11";
+  $("hero-update").textContent = currentLang === "zh" ? "最近更新：2026-12-01" : "Last updated: 2026-12-01";
 }
 
 /* About */
