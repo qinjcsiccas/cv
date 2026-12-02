@@ -97,7 +97,7 @@ const DATA = {
           "role": "",
           "title": "Physics-informed machine learning for lifetime prediction of multi-layer ceramic capacitors",
           "journal": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
-          "detail": "2026, Early Access",
+          "detail": "2026, 16(11): 2522-2530",
           "roleType": "other",
           "doi": "10.1109/TCPMT.2026.3661614"
         },
@@ -354,7 +354,7 @@ const DATA = {
           "role": "",
           "title": "Physics-informed machine learning for lifetime prediction of multi-layer ceramic capacitors",
           "journal": "IEEE Transactions on Components, Packaging and Manufacturing Technology",
-          "detail": "2026, Early Access",
+          "detail": "2026, 16(11): 2522-2530",
           "roleType": "other",
           "doi": "10.1109/TCPMT.2026.3661614"
         },
@@ -562,7 +562,7 @@ function renderHero() {
   $("hero-tagline").textContent = currentLang === "zh" ? "AI for Materials · 材料智能研究" : "AI for Materials";
   $("hero-projects-cta").textContent = currentLang === "zh" ? "代表性研究" : "Selected Research";
   $("hero-pubs-cta").textContent = currentLang === "zh" ? "论文发表" : "Publications";
-  $("hero-update").textContent = currentLang === "zh" ? "最近更新：2026-12-01" : "Last updated: 2026-12-01";
+  $("hero-update").textContent = currentLang === "zh" ? "最近更新：2026-12-03" : "Last updated: 2026-12-03";
 }
 
 /* About */
