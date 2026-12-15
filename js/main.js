@@ -15,12 +15,12 @@ const DATA = {
     },
     hero: {
       name: "秦锦成",
-      title: "博士后（助理研究员）",
-      affiliation: "中国科学院上海硅酸盐研究所"
+      title: "副研究员（巍峨青年科学家）",
+      affiliation: "中国科学院东莞材料科学与技术研究所"
     },
     about: {
       heading: "个人简介",
-      full: "秦锦成，中国科学院上海硅酸盐研究所博士后（助理研究员）。2018年获中南大学工学学士学位，2023年获中国科学院大学工学博士学位。以第一/共同第一作者或通讯作者发表论文{LEAD_AUTHOR_COUNT}篇，相关成果发表于 Nat. Electron.、Mater. Sci. Eng. R Rep.、npj Comput. Mater. 等期刊。研究方向为 AI for Materials，重点关注数据驱动材料研究、材料数据库构建，以及大语言模型驱动的科研智能体与材料设计。现任 MGE Advances、AI for Science 青年编委。",
+      full: "秦锦成，中国科学院东莞材料科学与技术研究所新材料数智化研究部副研究员，入选“巍峨青年科学家”。2018年获中南大学工学学士学位，2023年获中国科学院大学工学博士学位，曾在中国科学院上海硅酸盐研究所从事博士后研究（助理研究员）。以第一/共同第一作者或通讯作者发表论文{LEAD_AUTHOR_COUNT}篇，相关成果发表于 Nat. Electron.、Mater. Sci. Eng. R Rep.、npj Comput. Mater. 等期刊。研究方向为 AI for Materials，重点关注数据驱动材料研究、材料数据库构建，以及大语言模型驱动的科研智能体与材料设计。现任 MGE Advances、AI for Science 青年编委。",
       btn_more: "展开更多 ▼",
       btn_less: "收起 ▲"
     },
@@ -272,12 +272,12 @@ const DATA = {
     },
     hero: {
       name: "Jincheng Qin",
-      title: "Postdoctoral Researcher",
-      affiliation: "Shanghai Institute of Ceramics, Chinese Academy of Sciences"
+      title: "Associate Research Fellow (Wei'e Young Scientist)",
+      affiliation: "Dongguan Institute of Materials Science and Technology, Chinese Academy of Sciences"
     },
     about: {
       heading: "About",
-      full: "Jincheng Qin is a postdoctoral researcher (Assistant Professor) at the Shanghai Institute of Ceramics, Chinese Academy of Sciences. He received his B.E. from Central South University in 2018 and his Ph.D. from the University of Chinese Academy of Sciences in 2023. He has published {LEAD_AUTHOR_COUNT} papers as first, co-first, or corresponding author, including work in Nat. Electron., Mater. Sci. Eng. R Rep., and npj Comput. Mater. His research focuses on AI for Materials, particularly data-driven materials research, materials database development, and large language model-driven scientific agents and materials design. He currently serves on the youth editorial boards of MGE Advances and AI for Science.",
+      full: "Jincheng Qin is an Associate Research Fellow and Wei'e Young Scientist in the Division of Intelligent Materials Informatics at the Dongguan Institute of Materials Science and Technology, Chinese Academy of Sciences. He received his B.E. from Central South University in 2018 and his Ph.D. from the University of Chinese Academy of Sciences in 2023. He previously conducted postdoctoral research at the Shanghai Institute of Ceramics, Chinese Academy of Sciences. He has published {LEAD_AUTHOR_COUNT} papers as first, co-first, or corresponding author, including work in Nat. Electron., Mater. Sci. Eng. R Rep., and npj Comput. Mater. His research focuses on AI for Materials, particularly data-driven materials research, materials database development, and large language model-driven scientific agents and materials design. He currently serves on the youth editorial boards of MGE Advances and AI for Science.",
       btn_more: "Read More ▼",
       btn_less: "Show Less ▲"
     },
@@ -562,7 +562,7 @@ function renderHero() {
   $("hero-tagline").textContent = currentLang === "zh" ? "AI for Materials · 材料智能研究" : "AI for Materials";
   $("hero-projects-cta").textContent = currentLang === "zh" ? "代表性研究" : "Selected Research";
   $("hero-pubs-cta").textContent = currentLang === "zh" ? "论文发表" : "Publications";
-  $("hero-update").textContent = currentLang === "zh" ? "最近更新：2026-12-03" : "Last updated: 2026-12-03";
+  $("hero-update").textContent = currentLang === "zh" ? "最近更新：2026-12-17" : "Last updated: 2026-12-17";
 }
 
 /* About */
