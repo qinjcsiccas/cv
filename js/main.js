@@ -15,7 +15,7 @@ const DATA = {
     },
     hero: {
       name: "秦锦成",
-      title: "副研究员（巍峨青年科学家）",
+      title: "副研究员",
       affiliation: "中国科学院东莞材料科学与技术研究所"
     },
     about: {
@@ -272,7 +272,7 @@ const DATA = {
     },
     hero: {
       name: "Jincheng Qin",
-      title: "Associate Research Fellow (Wei'e Young Scientist)",
+      title: "Associate Research Fellow",
       affiliation: "Dongguan Institute of Materials Science and Technology, Chinese Academy of Sciences"
     },
     about: {
