@@ -20,7 +20,7 @@ const DATA = {
     },
     about: {
       heading: "个人简介",
-      full: "秦锦成，中国科学院东莞材料科学与技术研究所新材料数智化研究部副研究员，入选“巍峨青年科学家”。2018年获中南大学工学学士学位，2023年获中国科学院大学工学博士学位，曾在中国科学院上海硅酸盐研究所从事博士后研究（助理研究员）。以第一/共同第一作者或通讯作者发表论文{LEAD_AUTHOR_COUNT}篇，相关成果发表于 Nat. Electron.、Mater. Sci. Eng. R Rep.、npj Comput. Mater. 等期刊。研究方向为 AI for Materials，重点关注数据驱动材料研究、材料数据库构建，以及大语言模型驱动的科研智能体与材料设计。现任 MGE Advances、AI for Science 青年编委。",
+      full: "秦锦成，中国科学院东莞材料科学与技术研究所新材料数智化研究部副研究员，入选“巍峨青年科学家”。2018年获中南大学工学学士学位，2023年获中国科学院大学工学博士学位，曾在中国科学院上海硅酸盐研究所从事博士后研究。以第一/共同第一作者或通讯作者发表论文{LEAD_AUTHOR_COUNT}篇，相关成果发表于 Nat. Electron.、Mater. Sci. Eng. R Rep.、npj Comput. Mater. 等期刊。研究方向为 AI for Materials，重点关注数据驱动材料研究、材料数据库构建，以及大语言模型驱动的科研智能体与材料设计。现任 MGE Advances、AI for Science 青年编委。",
       btn_more: "展开更多 ▼",
       btn_less: "收起 ▲"
     },
